@@ -1,0 +1,4 @@
+interface:
+  display_name: "智驾路测剪辑 · DaVinci Resolve"
+  short_description: "把多机位路测、主持人配音和同期声剪成按路况推进的实测视频"
+  default_prompt: "用 $resolve-roadtest 核对全程时间线、文稿和录音，按道路事件顺剪，保留关键动作，处理字幕和混音，并把结果放进指定的达芬奇时间线。"
