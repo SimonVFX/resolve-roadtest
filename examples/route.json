@@ -1,0 +1,20 @@
+{
+  "fps": 25,
+  "record_start": 0,
+  "events": [
+    {"id":"intro","kind":"opening","frames":150,"label":"现场提出问题"},
+    {"id":"tease","kind":"highlight","src":[370,435],"label":"先听一次现场反应"},
+    {"id":"mark","kind":"logo","frames":75},
+    {"id":"enter","kind":"sync","src":[150,250],"label":"进入巷子"},
+    {"id":"lead","kind":"drive","src":[250,310],"vo":[9,55],"label":"交代右侧停着的车"},
+    {"id":"why","kind":"explain","frames":100,"vo":[4,96],"label":"示意图解释让行"},
+    {"id":"pass","kind":"reaction","src":[310,370],"label":"先回路口看车身错开"},
+    {"id":"live","kind":"sync","src":[370,435],"label":"已经过去了"},
+    {"id":"rush","kind":"travel","src":[435,4210],"frames":105,"vo":[10,95],"label":"跨过无事件的直路"},
+    {"id":"arrive","kind":"drive","src":[4210,4225],"label":"恢复常速"},
+    {"id":"end","kind":"closing","frames":185,"label":"总结和告别"}
+  ],
+  "recaps": [
+    {"id":"over","kind":"recap","on":"end","at":30,"src":[260,416],"frames":52,"label":"静音回看巷口错身"}
+  ]
+}
