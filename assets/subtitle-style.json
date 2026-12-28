@@ -1,0 +1,10 @@
+{
+  "canvas": {"width": 3840, "height": 2160, "reference_fps": 25},
+  "track": "native_subtitle",
+  "font": {"family": "HarmonyOS Sans SC", "style": "Bold", "size": 50, "text_color": "#FFFFFF", "line_spacing": 0, "tracking": 30, "horizontal_alignment": "center"},
+  "transform": {"anchor": "center", "position_x": 1920, "position_y": 176, "normalized_x": 0.5, "normalized_y": 0.08148148148148149, "zoom_x": 1.0, "zoom_y": 1.0, "opacity_percent": 100},
+  "stroke": {"enabled": true, "color": "#000000", "size": 3, "outside_only": true},
+  "drop_shadow": {"enabled": true, "color": "#000000", "offset_x": 3, "offset_y": 0, "blur": 9, "opacity_percent": 84},
+  "background": {"enabled": false},
+  "caption_rules": {"preferred_lines": 1, "keep_decimal_point": true, "remove_sentence_punctuation": true, "remove_filler_by_meaning": true}
+}
